@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BELOW: a dark fantasy roguelike for Android</title>
+<meta name="description" content="Forty floors. Forty bosses. A dark fantasy action roguelike, free on Google Play.">
+<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:1rem auto;padding:0 1rem;line-height:1.55;background:#0d0b10;color:#e8e2d8}a{color:#f0b44c}img{width:100%;height:auto;border-radius:8px}h1{font-size:1.5rem;margin:.75rem 0 .25rem}.get{display:block;text-align:center;font-size:1.15rem;background:#f0b44c;color:#0d0b10;font-weight:700;text-decoration:none;padding:16px 20px;border-radius:8px;margin:1rem 0 .4rem}.small{font-size:.9rem;opacity:.85;margin-top:0}</style>
+</head>
+<body>
+<img src="banner-small.jpg" alt="BELOW" width="960" height="469">
+<h1>Forty floors. Forty bosses.</h1>
+<p>A dark fantasy action roguelike for Android. You move; your hero fights.</p>
+<a class="get" id="get" href="https://play.google.com/store/apps/details?id=com.belowgame.below">Get BELOW on Google Play</a>
+<p class="small">Free to download. Contains ads, with an optional purchase to remove adverts.</p>
+<ul>
+<li>Play as a Rogue, Warrior or Mage</li>
+<li>Upgrade your gear between runs</li>
+<li>Every boss has its own way of fighting</li>
+</ul>
+<p class="small"><a href="../">Catastrophic Pixels</a> &middot; <a href="privacy-policy.html">Privacy policy</a></p>
+<script>
+// Pass campaign labels (utm_...) from this page's address on to Google Play. Nothing is stored.
+var u=new URLSearchParams(location.search),k=['utm_source','utm_medium','utm_campaign'].filter(function(n){return u.get(n)});
+if(k.length)document.getElementById('get').href+='&referrer='+encodeURIComponent(k.map(function(n){return n+'='+encodeURIComponent(u.get(n))}).join('&'));
+</script>
+</body>
+</html>
